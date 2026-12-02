@@ -65,7 +65,7 @@ cached_train_model = st.cache_resource(show_spinner=False)(train_model)
 
 def main() -> None:
     st.set_page_config(page_title="鐵達尼號生存預測", page_icon="🚢")
-    st.title("🚢鐵達尼號生存預測")
+    st.title("🚢鐵達尼號生存預測💀")
     st.write("輸入一位乘客的資料，查看隨機森林模型估計的生存機率。")
 
     try:
